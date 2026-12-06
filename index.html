@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Fluent — English Practice Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">f.</span><span>fluent<span class="brand-dot">.</span><small>ENGLISH STUDIO</small></span></a>
+      <div class="side-label">YOUR SPACE</div>
+      <nav>
+        <button class="nav-item active" data-page="overview"><span>◫</span> Overview</button>
+        <button class="nav-item" data-page="reading"><span>▤</span> Reading</button>
+        <button class="nav-item" data-page="writing"><span>✎</span> Writing</button>
+        <button class="nav-item" data-page="speaking"><span>◉</span> Speaking</button>
+        <button class="nav-item" data-page="realtalk"><span>☏</span> Real Talk AI</button>
+        <button class="nav-item" data-page="listening"><span>♫</span> Listening</button>
+        <button class="nav-item" data-page="vocabulary"><span>✧</span> Vocabulary</button>
+        <button class="nav-item" data-page="grammar"><span>⌘</span> Grammar</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="level-card"><div class="level-icon">✦</div><div><b>Beginner path</b><small>One step at a time</small></div><span class="level-pill">A1</span></div>
+        <p>Small practice. Big progress.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">My learning <span>/</span> <b id="crumb">Overview</b></div>
+        <div class="top-actions"><span class="streak">🔥 <b id="streak">1</b> day streak</span><button class="avatar" title="Your profile">A</button></div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="welcome-row"><div><div class="eyebrow">SUNDAY, YOUR NEXT CHAPTER STARTS HERE</div><h1>Make English<br><em>your everyday.</em></h1><p class="subhead">A little practice today can make tomorrow easier.</p></div><div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-note"><span>✦</span><b>Keep going!</b><small>Progress comes with practice.</small></div><div class="hero-letter">A<span>+</span></div></div></div>
+        <div class="stats-grid">
+          <div class="stat-card"><span class="stat-icon purple">◷</span><small>Practice time</small><strong id="minutesStat">0 <i>min</i></strong><span class="stat-foot">Your learning time</span></div>
+          <div class="stat-card"><span class="stat-icon orange">✧</span><small>Words learned</small><strong id="wordsStat">0</strong><span class="stat-foot">Build your vocabulary</span></div>
+          <div class="stat-card"><span class="stat-icon green">✓</span><small>Activities done</small><strong id="doneStat">0</strong><span class="stat-foot">Every step counts</span></div>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">YOUR DAILY ROUTINE</div><h2>What would you like to practice?</h2></div><span class="tiny-tag">BEGINNER · A1</span></div>
+        <div class="practice-grid">
+          <button class="practice-card reading-card" data-go="reading"><span class="card-symbol">▤</span><span class="card-arrow">↗</span><b>Reading</b><small>Read simple stories and understand more.</small><span class="card-link">Start reading <i>→</i></span></button>
+          <button class="practice-card writing-card" data-go="writing"><span class="card-symbol">✎</span><span class="card-arrow">↗</span><b>Writing</b><small>Write a little every day and get feedback.</small><span class="card-link">Start writing <i>→</i></span></button>
+          <button class="practice-card speaking-card" data-go="speaking"><span class="card-symbol">◉</span><span class="card-arrow">↗</span><b>Speaking</b><small>Speak out loud and practice confidence.</small><span class="card-link">Start speaking <i>→</i></span></button>
+          <button class="practice-card listening-card" data-go="listening"><span class="card-symbol">♫</span><span class="card-arrow">↗</span><b>Listening</b><small>Listen carefully and catch each word.</small><span class="card-link">Start listening <i>→</i></span></button>
+        </div>
+        <div class="lower-grid"><div class="panel"><div class="panel-head"><div><div class="eyebrow">TODAY'S GOAL</div><h3>Your 15-minute plan</h3></div><span class="goal-ring">15<span>min</span></span></div><div class="goal-line"><span id="goalBar"></span></div><div class="goal-meta"><span id="goalText">0 of 15 minutes completed</span><b id="goalPercent">0%</b></div><div class="goal-tasks"><span>✓</span> Read one short passage <small>5 min</small></div><div class="goal-tasks"><span>○</span> Write three sentences <small>5 min</small></div><div class="goal-tasks"><span>○</span> Listen and repeat <small>5 min</small></div></div>
+          <div class="quote-panel"><div class="quote-mark">“</div><p>Don't be afraid to make mistakes. Every mistake is a step toward better English.</p><span>YOUR DAILY REMINDER</span><div class="quote-spark">✳</div></div></div>
+      </section>
+
+      <section class="page" id="page-reading">
+        <div class="page-intro"><div class="eyebrow">SKILL 01 · READ & UNDERSTAND</div><h1>Reading <em>room.</em></h1><p>Read at your own pace. Then check what you understood.</p></div>
+        <div class="lesson-layout"><article class="panel lesson-panel"><div class="lesson-meta"><span class="tiny-tag">A1 · EASY</span><span>5 min read</span></div><h2>A day at the park</h2><p class="reading-text">Mina likes going to the park. She goes there every Saturday morning. The park is near her house. She walks under the big green trees and watches the birds. Sometimes, she reads a book on a bench. Today, she meets her friend Sara. They talk, laugh, and eat apples together. Mina feels happy because she enjoys spending time outside.</p><div class="word-help"><b>New words</b><span><strong>near</strong> — not far away</span><span><strong>bench</strong> — a long seat</span><span><strong>outside</strong> — not inside a building</span></div><button class="primary-btn" id="readingDone">I finished reading <span>→</span></button></article>
+          <aside class="panel quiz-panel"><div class="eyebrow">QUICK CHECK</div><h3>Test your understanding</h3><div class="question"><b>1. When does Mina go to the park?</b><label><input type="radio" name="q1" value="a"> Every Monday</label><label><input type="radio" name="q1" value="b"> Every Saturday</label><label><input type="radio" name="q1" value="c"> Every evening</label></div><div class="question"><b>2. Who does Mina meet today?</b><label><input type="radio" name="q2" value="a"> Sara</label><label><input type="radio" name="q2" value="b"> Her teacher</label><label><input type="radio" name="q2" value="c"> Her sister</label></div><button class="primary-btn" id="checkReading">Check answers <span>→</span></button><div class="feedback" id="readingFeedback"></div></aside></div>
+      </section>
+
+      <section class="page" id="page-writing">
+        <div class="page-intro"><div class="eyebrow">SKILL 02 · EXPRESS YOURSELF</div><h1>Writing <em>desk.</em></h1><p>Start with simple sentences. Your ideas matter more than perfection.</p></div>
+        <div class="panel writing-panel"><div class="writing-prompt"><span class="prompt-icon">✎</span><div><small>TODAY'S WRITING PROMPT</small><h3>Write about your daily routine.</h3><p>What time do you wake up? What do you do in the morning?</p></div></div><textarea id="writingInput" placeholder="I wake up at 7 o'clock. Then I..."></textarea><div class="writing-footer"><span id="wordCount">0 words</span><button class="primary-btn" id="getFeedback">Get writing feedback <span>✦</span></button></div><div class="feedback large-feedback" id="writingFeedback"><div class="feedback-empty">✧ Your feedback will appear here. Write a few sentences to begin.</div></div><p class="privacy-note">AI feedback needs your own API key configured on the website server. Without it, you'll still get basic writing tips.</p></div>
+      </section>
+
+      <section class="page" id="page-speaking">
+        <div class="page-intro"><div class="eyebrow">SKILL 03 · SPEAK WITH CONFIDENCE</div><h1>Speaking <em>studio.</em></h1><p>Listen to the example, then try saying it yourself.</p></div>
+        <div class="panel speaking-panel"><div class="speak-top"><div><span class="tiny-tag">TODAY'S SPEAKING TASK</span><h2>Introduce yourself</h2><p>Say these sentences in your own voice.</p></div><div class="mic-illustration">◉</div></div><div class="sample-speech">“Hello! My name is ____. I am from Bangladesh. I am learning English. I like reading books and listening to music.”</div><div class="speak-actions"><button class="secondary-btn" id="hearSample">▶ Hear example</button><button class="primary-btn" id="recordBtn">● Start speaking</button></div><div class="transcript" id="transcript">Your spoken words will appear here when speech recognition is supported by your browser.</div><div class="feedback" id="speechFeedback"></div><small class="privacy-note">Speech recognition availability depends on your browser. Microphone permission is required.</small></div>
+      </section>
+
+
+      <section class="page" id="page-realtalk">
+        <div class="page-intro"><div class="eyebrow">YOUR PERSONAL ENGLISH CONVERSATION PARTNER</div><h1>Real <em>talk.</em></h1><p>Have a natural conversation in English. Your AI partner will gently correct mistakes and help you improve.</p></div>
+        <div class="panel realtalk-panel">
+          <div class="realtalk-header"><div class="ai-avatar">✦</div><div><b>Fluent AI Partner</b><small><span class="online-dot"></span> Ready to practice · Beginner friendly</small></div><span class="tiny-tag">A1 LEVEL</span></div>
+          <div class="talk-controls"><label for="talkTopic">Conversation topic</label><select id="talkTopic"><option value="daily life">Daily life</option><option value="introducing yourself">Introducing yourself</option><option value="school and study">School & study</option><option value="hobbies">Hobbies</option><option value="food">Food</option><option value="travel">Travel</option><option value="free conversation">Surprise me</option></select><label class="voice-toggle"><input type="checkbox" id="voiceReplies" checked> Read AI replies aloud</label></div>
+          <div class="chat-window" id="chatWindow" aria-live="polite">
+            <div class="chat-message ai"><span class="chat-avatar">✦</span><div class="bubble"><b>Fluent AI</b><p>Hi! I'm your English practice partner. 😊 Let's have a simple conversation. What is your name?</p></div></div>
+          </div>
+          <div class="talk-status" id="talkStatus">Tip: Speak or type in English. It's okay to make mistakes!</div>
+          <div class="chat-compose"><textarea id="chatInput" rows="2" placeholder="Type your answer in English..."></textarea><div class="compose-actions"><button class="mic-btn" id="chatMic" title="Speak your answer">🎙 Speak</button><button class="primary-btn" id="sendChat">Send <span>➤</span></button></div></div>
+          <div class="talk-bottom"><button class="text-btn" id="newChat">↻ Start a new conversation</button><small>Your conversations are not saved to an account.</small></div>
+        </div>
+        <div class="talk-note"><b>How it works</b><span>1. Talk naturally by typing or microphone.</span><span>2. Fluent AI replies and keeps the conversation going.</span><span>3. If you make a mistake, it shows a gentle correction and a better sentence.</span></div>
+      </section>
+      <section class="page" id="page-listening">
+        <div class="page-intro"><div class="eyebrow">SKILL 04 · TRAIN YOUR EARS</div><h1>Listening <em>lounge.</em></h1><p>Listen to the short passage and answer the questions.</p></div>
+        <div class="panel listening-panel"><div class="audio-art"><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>LISTENING PRACTICE · A1</span></div><h2>A morning routine</h2><p>Listen to the passage. You can play it more than once.</p><button class="primary-btn" id="playAudio">▶ Play listening</button><div class="question"><b>1. What time does Alex wake up?</b><label><input type="radio" name="l1" value="a"> 6 o'clock</label><label><input type="radio" name="l1" value="b"> 7 o'clock</label><label><input type="radio" name="l1" value="c"> 8 o'clock</label></div><div class="question"><b>2. What does Alex drink?</b><label><input type="radio" name="l2" value="a"> Tea</label><label><input type="radio" name="l2" value="b"> Juice</label><label><input type="radio" name="l2" value="c"> Milk</label></div><button class="secondary-btn" id="showTranscript">Show transcript</button><p class="transcript hidden" id="audioTranscript">Alex wakes up at seven o'clock every morning. He makes his bed and washes his face. Then he eats bread and drinks a glass of milk. After breakfast, he walks to the bus stop.</p><button class="primary-btn" id="checkListening">Check answers →</button><div class="feedback" id="listeningFeedback"></div></div>
+      </section>
+
+      <section class="page" id="page-vocabulary">
+        <div class="page-intro"><div class="eyebrow">BUILD YOUR WORD BANK</div><h1>Daily <em>vocabulary.</em></h1><p>Learn useful words and save the ones you want to remember.</p></div>
+        <div class="vocab-grid" id="vocabGrid"></div><div class="panel vocab-footer"><span id="savedWords">0 words saved</span><button class="secondary-btn" id="reviewWords">Review saved words</button></div>
+      </section>
+
+      <section class="page" id="page-grammar">
+        <div class="page-intro"><div class="eyebrow">SMALL LESSONS · STRONG FOUNDATIONS</div><h1>Grammar <em>corner.</em></h1><p>Understand the basics with simple examples.</p></div>
+        <div class="panel grammar-panel"><span class="tiny-tag">LESSON 01 · A1</span><h2>Present simple</h2><p>We use the present simple to talk about habits, routines, and facts.</p><div class="grammar-examples"><div><small>I / YOU / WE / THEY</small><b>I play football.</b><span>Use the base verb.</span></div><div><small>HE / SHE / IT</small><b>She plays football.</b><span>Add <strong>-s</strong> to most verbs.</span></div></div><div class="question"><b>Choose the correct sentence:</b><label><input type="radio" name="g1" value="a"> She go to school.</label><label><input type="radio" name="g1" value="b"> She goes to school.</label><label><input type="radio" name="g1" value="c"> She going to school.</label></div><button class="primary-btn" id="checkGrammar">Check answer →</button><div class="feedback" id="grammarFeedback"></div></div>
+      </section>
+      <footer class="footer">MADE FOR YOUR NEXT CHAPTER <span>✦</span> Keep learning, one day at a time.</footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body></html>
